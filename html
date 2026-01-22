@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+        .overlay {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            pointer-events: none;
+            z-index: 9999;
+        }
+        .timer {
+            font-size: 36px;
+            font-weight: bold;
+            color: #0f0;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: 2px solid #0f0;
+            box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الإعلان يتم تحميله مباشرة مع بدء الصفحة (يظهر عادةً خلال الثانية الأولى أو الثواني الأولى) -->
+    <script async="async" data-cfasync="false" src="https://pl25907370.effectivegatecpm.com/e0a4661c3a692ee26652303edd7dddf6/invoke.js"></script>
+    <div id="container-e0a4661c3a692ee26652303edd7dddf6"></div>
+
+    <!-- العداد صغير نسبياً وفي الجانب الأيمن العلوي -->
+    <div class="overlay">
+        <div class="timer" id="timer">10</div>
+    </div>
+
+    <!-- بدء العد التنازلي مباشرة، والتحويل فور انتهاء الوقت (عندما يصبح 0) -->
+    <script>
+        let seconds = 10;
+        const timerElement = document.getElementById('timer');
+        
+        const countdown = setInterval(() => {
+            seconds--;
+            if (timerElement) {
+                timerElement.textContent = seconds;
+            }
+            
+            if (seconds <= 0) {
+                clearInterval(countdown);
+                window.location.href = "https://youtu.be/eHqOoTxOYqk?si=YIhejiE8LWsFjpgs";
+            }
+        }, 1000);
+    </script>
+
+</body>
+</html>
